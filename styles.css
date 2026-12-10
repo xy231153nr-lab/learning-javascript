@@ -53,3 +53,7 @@ body
     display:flex;
     flex-direction:column;
 }
+h1,p
+{
+    color:#00000026;
+}
