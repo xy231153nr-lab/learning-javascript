@@ -49,6 +49,7 @@ video
 }
 body
 {
+    background-color:#0F2647;
     margin: 0;
     display:flex;
     flex-direction:column;
